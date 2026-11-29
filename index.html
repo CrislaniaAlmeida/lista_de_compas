@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Organize suas compras de um jeito simples e prático.">
+  <title>Minha Lista de Compras</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="cabecalho">
+      <div class="logo" aria-hidden="true">🛒</div>
+      <p class="subtitulo">Organize suas compras</p>
+      <h1>Lista de Compras</h1>
+      <p class="descricao">Adicione os produtos que você precisa e marque quando já tiver comprado.</p>
+    </header>
+
+    <form id="formulario-item" class="formulario">
+      <label class="texto-oculto" for="campo-item">Nome do produto</label>
+      <input
+        type="text"
+        id="campo-item"
+        placeholder="Digite um produto..."
+        maxlength="80"
+        autocomplete="off"
+      >
+      <button type="submit" class="botao-adicionar">Adicionar</button>
+    </form>
+
+    <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+
+    <section class="secao-lista" aria-labelledby="titulo-lista">
+      <div class="topo-lista">
+        <h2 id="titulo-lista">Meus produtos</h2>
+        <span id="contador" class="contador">0 itens</span>
+      </div>
+
+      <ul id="lista-itens" class="lista-itens">
+        <li class="lista-vazia">Sua lista está vazia. Adicione o primeiro produto!</li>
+      </ul>
+    </section>
+
+    <footer class="rodape">
+      Feito para deixar suas compras mais organizadas.
+    </footer>
+  </main>
+</body>
+</html>
